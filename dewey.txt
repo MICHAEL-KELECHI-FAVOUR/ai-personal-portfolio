@@ -1,0 +1,296 @@
+Here is the HTML document organized in Dewey Decimal-style hierarchical numbering:
+
+---
+
+1.0 Document Root
+
+1.1 HTML Element (`<html lang="en">`)
+
+1.1.1 Head Section (`<head>`)
+
+1.1.1.1 Meta & Configuration
+- Charset declaration (`UTF-8`)
+- Viewport settings
+- Meta description (Michael Kelechi Favour portfolio)
+- Meta author
+- Title (`Michael Kelechi Favour | Full Stack Developer Portfolio`)
+
+1.1.1.2 Tailwind CSS Configuration
+- Tailwind CDN script
+- Custom theme extension (colors: dark primary `#0f172a`, dark secondary `#152032`, accent blue `#3b82f6`, accent purple `#a855f7`, accent green `#22c55e`)
+- Font family (Inter, system-ui, sans-serif)
+
+1.1.1.3 External Resources
+- Font Awesome CSS (`6.5.0`)
+- Google Fonts preconnect
+- Inter font family import
+- Custom stylesheet (`./CSS/output.css`)
+
+1.1.2 Body Element (`<body>`)
+- Classes: `bg-dark-primary`, `text-gray-100`, `font-sans`, `antialiased`, `min-h-screen`, `flex flex-col`
+
+1.2 Navigation Bar (`<header>`)
+
+1.2.1 Header Container
+- Sticky positioning (`top-0`, `z-50`)
+- Background (`bg-dark-primary/95`, `backdrop-blur-sm`)
+- Border (`border-b border-gray-800`)
+- Shadow (`shadow-lg`)
+- Max-width container (`max-w-7xl`, centered)
+
+1.2.2 Logo Section (Left)
+- Anchor link (`#home`)
+- MKF Logo image (`./Images/logo.png.jpeg`)
+- Container with rounded corners and overflow hidden
+
+1.2.3 Desktop Navigation Links (Center, hidden on mobile)
+- Home (`#home`)
+- About (`#about`)
+- Skills (`#skills`)
+- Resume (`#resume`)
+- Projects (`#projects`)
+- Contact (`#contact`)
+
+1.2.4 Contact Me Button (Desktop, hidden on mobile)
+- Styled link with blue background, shadow, rounded-lg
+
+1.2.5 Mobile Hamburger Menu
+- Bars icon button (`lg:hidden`)
+
+1.3 Hero Section (`<section id="home">`)
+
+1.3.1 Background Layer
+- Gradient (`bg-linear-to-br` from dark-primary via dark-secondary to dark-primary)
+- Background image (Unsplash, laptop/workspace, opacity 10%)
+- Bottom gradient overlay
+
+1.3.2 Hero Content
+- Centered text, max-width container (`max-w-4xl`)
+
+1.3.2.1 Name
+- H1 heading (`text-4xl` to `text-6xl`)
+- "Michael Kelechi" in white, "Favour" in accent-blue
+
+1.3.2.2 Title
+- Subtitle ("Aspiring Full Stack Developer" in accent-purple)
+
+1.3.2.3 Introduction
+- Paragraph about microbiology background, passion for technology and AI
+
+1.3.2.4 Call-to-Action Buttons
+- Primary: "Download CV" (green background, download icon)
+- Secondary: "View Projects" (outlined blue border, folder icon)
+
+2.0 About Section (`<section id="about">`)
+
+2.1 Section Container
+- Background (`bg-dark-secondary`)
+- Two-column grid (`lg:grid-cols-2`)
+
+2.2 Left Column: Text Content (order-2 on mobile, order-1 on desktop)
+
+2.2.1 Section Heading
+- "About" in white, "Me" in accent-blue
+
+2.2.2 Biography Paragraphs
+- Background in microbiology
+- Transition to web development
+- Leadership experience (PRO, President, South-East Governor)
+- Professional hairstylist career
+
+2.2.3 Quick Stats Grid (3 columns)
+- B.Sc. Microbiology
+- 5+ Projects
+- 3 Leadership Roles
+
+2.3 Right Column: Professional Portrait (order-1 on mobile, order-2 on desktop)
+
+2.3.1 Image Frame
+- Decorative gradient glow (animated pulse)
+- Decorative border frame (blue to purple to green gradient)
+- Main portrait image (`./Images/about.jpg.jpeg`)
+- Subtle overlay gradient
+- Floating blur elements (blue and purple orbs)
+- Corner accent borders (top-right blue, bottom-left purple)
+
+3.0 Skills Section (`<section id="skills">`)
+
+3.1 Section Header
+- "My" in white, "Skills" in accent-blue
+- Description paragraph
+
+3.2 Skills Grid (`lg:grid-cols-3`)
+
+3.2.1 Skill Card 1: HTML5
+- Icon: HTML5 (orange, `fa-html5`)
+- Description: Semantic markup, accessibility, modern HTML5 features
+
+3.2.2 Skill Card 2: CSS3
+- Icon: CSS3 (blue, `fa-css3-alt`)
+- Description: Advanced styling, animations, Flexbox, Grid, responsive design
+
+3.2.3 Skill Card 3: Tailwind CSS
+- Icon: Wind (cyan, `fa-wind`)
+- Description: Utility-first framework, rapid UI development, custom configurations
+
+3.2.4 Skill Card 4: GitHub
+- Icon: GitHub (white, `fa-github`)
+- Description: Version control, repository management, collaborative workflows
+
+3.2.5 Skill Card 5: AI Prompt Engineering
+- Icon: Robot (purple, `fa-robot`)
+- Description: Effective prompts, chain-of-thought reasoning, AI-enhanced workflows
+
+3.2.6 Skill Card 6: Responsive Design
+- Icon: Mobile screen (green, `fa-mobile-screen`)
+- Description: Mobile-first, breakpoint optimization, fluid layouts
+
+4.0 Resume Section (`<section id="resume">`)
+
+4.1 Section Header
+- "My" in white, "Resume" in accent-blue
+- Subtitle ("Professional background and qualifications")
+
+4.2 Resume Container
+- White background, rounded-2xl, shadow-2xl
+
+4.2.1 Resume Header
+- Dark background, white text, centered
+- Name: Michael Kelechi Favour
+- Title: Aspiring Full Stack Developer
+- Contact info row (email, location, GitHub)
+
+4.2.2 Resume Body
+
+4.2.2.1 Professional Summary
+- Icon: User (`fa-user`)
+- Paragraph about microbiology background, technical skills, leadership, entrepreneurship
+
+4.2.2.2 Education
+- Icon: Graduation cap (`fa-graduation-cap`)
+- B.Sc. in Microbiology, ESUT (Enugu State University of Science and Technology)
+
+4.2.2.3 Technical Skills
+- Icon: Code (`fa-code`)
+- Skill tags: HTML, CSS, Tailwind CSS, GitHub, Responsive Design, AI Prompt Engineering
+
+4.2.2.4 Leadership Experience
+- Icon: Users (`fa-users`)
+- Departmental Public Relations Officer
+- Departmental President
+- South-East Governor
+
+4.2.2.5 Additional Experience
+- Icon: Briefcase (`fa-briefcase`)
+- Professional Male Hairstylist
+
+4.2.2.6 Career Objective
+- Icon: Bullseye (`fa-bullseye`)
+- Quote about intersection of technology, innovation, science, and entrepreneurship
+
+4.2.3 Resume Footer
+- "References available upon request"
+
+4.3 Download Button
+- "Download Resume as PDF" (blue background, PDF icon)
+
+5.0 Projects Section (`<section id="projects">`)
+
+5.1 Section Header
+- "My" in white, "Projects" in accent-blue
+- Description about learning journey
+
+5.2 Projects Grid (`md:grid-cols-2`)
+
+5.2.1 Project 1: Professional Hairstyling Website
+
+5.2.1.1 Project Image
+- Screenshot (`./Images/hairstyle.jpg.jpeg`)
+
+5.2.1.2 Project Details
+- Title
+- Problem Solved: Online platform for hairstyling services
+- Process: Requirement gathering, UI planning, responsive design, HTML/CSS development
+- Tech tags: HTML, CSS
+
+5.2.2 Project 2: Personal Portfolio Website
+
+5.2.2.1 Project Image
+- Screenshot (`./Images/portfolio.jpg`)
+
+5.2.2.2 Project Details
+- Title
+- Problem Solved: Professional digital presence
+- Process: Wireframing, responsive design, Grid and Flexbox
+- Tech tags: HTML, CSS, AI Prompt Engineering
+
+5.2.3 Project 3: Guidance & Counseling Website
+
+5.2.3.1 Project Image
+- Screenshot (`./Images/guidance.jpg.jpeg`)
+
+5.2.3.2 Project Details
+- Title
+- Problem Solved: Counseling resources for students
+- Process: Content planning, user-friendly interface, responsive development
+- Tech tags: HTML, CSS
+
+5.2.4 Project 4: Mama Ejima Babies Website
+
+5.2.4.1 Project Image
+- Screenshot (`./Images/babies.jpg.jpeg`)
+
+5.2.4.2 Project Details
+- Title
+- Problem Solved: Online platform for children's smart clothing
+- Process: AI-assisted planning, vibe engineering, chain-of-thought prompting, design refinement, frontend development
+- Tech tags: HTML, Tailwind CSS, AI Prompt Engineering
+
+6.0 Contact Section (`<section id="contact">`)
+
+6.1 Section Header
+- "Get In" in white, "Touch" in accent-blue
+- Subtitle about collaboration
+
+6.2 Contact Grid (`lg:grid-cols-2`)
+
+6.2.1 Contact Form
+- Name input field
+- Email input field
+- Message textarea
+- Submit button ("Send Message" with paper plane icon)
+
+6.2.2 Contact Info & Social
+
+6.2.2.1 Contact Information
+- Email (contact@michaelkelechifavour.gmail)
+- Location (Enugu Nigeria)
+
+6.2.2.2 Social Links
+- LinkedIn (blue, `#0077b5`)
+- GitHub (gray)
+- X/Twitter (sky, `#1da1f2`)
+
+6.2.2.3 Callout Box
+- Gradient background (blue to purple)
+- Quote about openness to opportunities
+
+7.0 Footer (`<footer>`)
+
+7.1 Footer Container
+- Background (`bg-dark-primary`)
+- Border top (`border-gray-800`)
+- Flex layout (`md:flex-row`)
+
+7.2 Full Logo
+- Image (`./Images/logo.png.jpeg`)
+- Rounded corners
+
+7.3 Social Media Icons
+- LinkedIn
+- GitHub
+- X/Twitter
+- WhatsApp (green, `#25d366`)
+
+7.4 Copyright
+- "© 2026 Michael Kelechi Favour. All Rights Reserved."

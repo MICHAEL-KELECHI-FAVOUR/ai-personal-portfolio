@@ -1,0 +1,225 @@
+Act as a Senior Frontend Developer, UI/UX Designer, ATS Resume Writer. Build a modern, professional, fully responsive single-page Personal Portfolio Website for a growing Full Stack Web Developer using ONLY HTML and Tailwind CSS. Do not use JavaScript, React, Bootstrap, or external CSS files.
+
+GENERAL REQUIREMENTS:
+
+ Use semantic HTML5 elements.
+ Use Tailwind CSS utility classes only.
+ Follow mobile-first responsive design principles.
+ Add meaningful comments throughout the code.
+ Use clean indentation and professional code structure.
+ Use modern UI/UX principles.
+ Use a dark professional theme.
+
+COLOR PALETTE:
+
+ Dark Blue: #0f172a
+ Blue Shade: #152032
+ Light Blue: #3b82f6
+ Purple: #a855f7
+ Green: #22c55e
+
+LAYOUT REQUIREMENTS:
+
+1. NAVIGATION BAR
+
+ Sticky navigation bar.
+ Dark shiny blue background (#0f172a).
+ Logo positioned at the far left.
+ Navigation links centered:
+
+   Home
+   About
+   Skills
+   Resume
+   Projects
+   Contact
+ "Contact Me" button positioned on the far right.
+ Mobile hamburger menu for smaller screens.
+ Hover effects on navigation links using the color palette.
+
+2. HERO SECTION
+
+ Occupy approximately 30% of viewport height.
+ Full width.
+ Professional hero image with subtle overlay.
+ Display:
+
+   Michael Kelechi Favour
+   Aspiring Full Stack Developer
+ Professional introduction:
+  "A Microbiology graduate and aspiring Full Stack Developer passionate about technology, innovation, AI, and building digital solutions that create meaningful impact."
+ Include:
+
+   Download CV Button
+   View Projects Button
+
+3. ABOUT SECTION
+
+ Two-column responsive layout.
+ Left side:
+
+   About Me heading
+   Professional biography
+ Right side:
+
+  * Professional photo
+ On mobile:
+
+   Stack vertically.
+
+4. SKILLS SECTION
+
+ Section heading: My Skills
+ Display skills as responsive cards using CSS Grid.
+ Include:
+
+   HTML
+   CSS
+   Tailwind CSS
+   GitHub
+   AI Prompt Engineering
+ Each card should contain:
+
+   Icon
+   Skill title
+   Brief description
+   Add hover effects.
+
+5. ATS-COMPLIANT RESUME SECTION
+   Create a complete ATS-friendly resume including:
+
+Name:
+Michael Kelechi Favour
+
+Professional Summary:
+Microbiology graduate and aspiring Full Stack Developer with growing experience in HTML, CSS, Tailwind CSS, GitHub, and AI-assisted development. Passionate about combining science, technology, and innovation to solve real-world problems.
+
+Education:
+Bachelor of Science (B.Sc.) in Microbiology
+
+Technical Skills:
+
+ HTML
+ CSS
+ Tailwind CSS
+ GitHub
+ Responsive Design
+ AI Prompt Engineering
+
+Leadership Experience:
+
+ Departmental Public Relations Officer
+ Departmental President
+ South-East Governor
+
+Additional Experience:
+
+ Professional Male Hairstylist
+
+Career Objective:
+To build a career at the intersection of technology, innovation, science, and entrepreneurship.
+
+Display the resume professionally inside the page.
+
+6. PROJECTS SECTION
+Heading:
+"My Projects"
+
+Subtitle:
+"A collection of projects showcasing my learning journey and practical experience in web development."
+
+Display projects as responsive cards.
+
+PROJECT 1:
+Professional Hairstyling Website
+
+Problem Solved:
+Created an online platform for showcasing hairstyling services and improving customer engagement.
+
+Process:
+
+Requirement gathering
+UI planning
+Responsive design
+Development using HTML and CSS
+
+Technologies:
+HTML, CSS
+
+PROJECT 2:
+Personal Portfolio Website
+
+Problem Solved:
+Created a professional digital presence to showcase skills, projects, and career goals.
+
+Process:
+
+Responsive design
+Grid and Flexbox implementation
+
+Technologies:
+HTML, CSS
+
+PROJECT 3:
+Guidance & Counseling Website
+
+Problem Solved:
+Provided students with access to counseling resources and support information.
+
+Process:
+
+Content planning
+User-friendly interface design
+Responsive development
+
+Technologies:
+HTML, CSS
+
+PROJECT 4:
+Mama Ejima Babies Website
+
+Problem Solved:
+Developed an online platform for a children's smart clothing company.
+
+Process:
+
+AI-assisted planning
+Vibe engineering
+Chain-of-thought prompting
+Design refinement
+Frontend development
+
+Technologies:
+HTML, CSS, Tailwind CSS, AI Prompt Engineering
+
+7. CONTACT SECTION
+   Heading:
+   Get In Touch
+
+Include:
+
+Contact Form
+
+Name
+Email
+Message
+Submit Button
+
+Social Links:
+
+LinkedIn
+GitHub
+Twitter/X
+
+Use Font Awesome icons.
+
+8. FOOTER
+
+Same background color as navigation bar.
+Sticky footer.
+Social media icons.
+Copyright:
+
+© 2026 Michael Kelechi Favour. All Rights Reserved.
+
+Note: Generate complete, production-ready HTML and Tailwind CSS code with professional comments, proper indentation, responsive design, and clean structure.
